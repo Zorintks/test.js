@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Exercício JavaScript</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Exercício JavaScript 🧠</h1>
+
+    <p id="mensagem">Clique nos botões para interagir</p>
+
+    <input
+      type="text"
+      id="nomeInput"
+      placeholder="Digite seu nome"
+    />
+
+    <div class="buttons">
+      <button onclick="mostrarNome()">Mostrar nome</button>
+      <button onclick="mudarCor()">Mudar cor</button>
+      <button onclick="incrementar()">Incrementar</button>
+      <button onclick="resetar()">Resetar</button>
+    </div>
+
+    <p>Contador: <span id="contador">0</span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
